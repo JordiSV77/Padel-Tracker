@@ -2,3 +2,6 @@
 
 /* Version 2: comparativa visible durante el registro */
 .comparison{margin:20px 0 14px;padding:14px;border:1px solid #ccd9df;border-radius:14px;background:#f7fafb}.comparison h3{margin:0 0 12px;font-size:1.08rem}.compare-wrap{overflow-x:auto}.comparison table{table-layout:fixed;min-width:0}.comparison th:first-child{width:48%}.comparison th:not(:first-child),.comparison td{text-align:center;overflow-wrap:anywhere}.comparison th,.comparison td{padding:10px 5px}.comparison .compare-higher{font-weight:800;background:#fce7df;color:#823720;border-radius:5px}.comparison .hint{margin-bottom:0}@media(prefers-color-scheme:dark){.comparison{background:#223b4c;border-color:#4a6572}.comparison .compare-higher{background:#62392d;color:#ffe2d5}}
+
+/* Estadisticas 3.0 */
+nav{flex-wrap:wrap}select{display:block;width:100%;margin-top:7px;padding:12px;border:1px solid #aabfc9;border-radius:10px;font:inherit;background:inherit;color:inherit}.stat-bars{display:flex;align-items:end;gap:8px;overflow-x:auto;padding:14px 4px;border-bottom:2px solid #aabfc9;min-height:205px}.stat-col{display:flex;flex:1 0 46px;max-width:80px;flex-direction:column;align-items:center;gap:5px}.stat-bar{width:80%;background:#168441;border-radius:5px 5px 0 0}.stat-col small{font-size:.75rem}.stat-col strong{font-size:.85rem}
